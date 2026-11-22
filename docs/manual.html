@@ -10,7 +10,7 @@
 
 <!-- ========== NAV BAR ========== -->
 <nav class="nav-bar">
-    <div class="nav-brand">Tidesy Manual <span class="version-pill" style="display:inline-block;padding:3px 10px;margin-left:10px;background:#1f6feb;color:#fff;border-radius:11px;font-size:11px;font-weight:600;letter-spacing:0.3px;vertical-align:middle;">v3.2.0 &middot; October 17, 2026</span></div>
+    <div class="nav-brand">Tidesy Manual <span class="version-pill" style="display:inline-block;padding:3px 10px;margin-left:10px;background:#1f6feb;color:#fff;border-radius:11px;font-size:11px;font-weight:600;letter-spacing:0.3px;vertical-align:middle;">v3.2.0 &middot; November 21, 2026</span></div>
     <button class="nav-hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu">&#9776;</button>
     <div class="nav-menu">
         <a href="#quick-setup">Quick Setup</a>
@@ -384,6 +384,9 @@
     <h3>NOAA Harmonic Stations</h3>
     <p>NOAA operates a network of approximately 3,000 permanent tide stations around the U.S. coastline. Each station uses <strong>harmonic analysis</strong> &mdash; mathematical models based on decades of water level observations &mdash; to predict future tide levels. Tidesy downloads predictions directly from these stations.</p>
 
+    <h3 id="sec-hilo-stations">High/Low-Only Stations (HI/LO)</h3>
+    <p>Many smaller harbors and bays have a NOAA <strong>subordinate station</strong> instead of a full harmonic one. NOAA publishes only the times and heights of the high and low tides for these, worked out from a nearby reference station. Tidesy can show them too: it draws the curve between the highs and lows, so the highs and lows are exact and the curve in between is a close estimate. These stations show an orange <strong>HI/LO &ndash; NO GAUGE</strong> badge on the chart, on the large view, and on the web dashboard. They have no real-time water-level gauge, so observed water level and surge are not available for them. If you want both, pair one with a nearby full station that has a gauge.</p>
+
     <h3>Reading Tide Values</h3>
     <p>On the Tidesy display and web dashboard:</p>
     <ul>
@@ -688,10 +691,11 @@
     <p>After the first boot, the Edit Settings page at <code>tidesy.local</code> opens automatically. This is where you configure all device settings &mdash; stations, display, location, alerts, colors, Vestaboard, and more. You can return to Edit Settings at any time from the web dashboard.</p>
 
     <h3>Station Selection</h3>
-    <p>Tidesy uses NOAA harmonic tide stations for predictions. On first setup, it downloads a directory of ~3,000 stations.</p>
+    <p>Tidesy uses NOAA tide stations for predictions. On first setup, it downloads a directory of every harmonic station (about 1,300) plus the high/low-only stations near you.</p>
     <ul>
         <li><strong>One-time download:</strong> Takes approximately 60 seconds. Runs in the background. A progress banner shows the download status.</li>
-        <li><strong>Search:</strong> Type a station name or NOAA station ID in the search box. Results appear as you type.</li>
+        <li><strong>Search:</strong> Type a station name or NOAA station ID in the search box. Results appear as you type. High/low-only stations within about 190 miles (300 km) of your Tidesy are in the directory and are tagged <strong>HI/LO</strong> (see <a href="#sec-hilo-stations">High/Low-Only Stations</a>).</li>
+        <li><strong>Any station by number:</strong> To follow a station farther away, type its 7-digit NOAA station number. If it is not in the directory, Tidesy looks it up at NOAA and shows it marked <em>(from NOAA)</em>, ready to add.</li>
         <li><strong>State filter:</strong> Narrow results by state using the dropdown.</li>
         <li><strong>Near Me:</strong> Click the <strong>Near Me</strong> button to find the closest stations to your location, shown with distances in miles.</li>
         <li><strong>Up to 3 stations:</strong> Click a search result to assign it to Station 1, 2, or 3 using the <strong>+1</strong>, <strong>+2</strong>, <strong>+3</strong> buttons.</li>
@@ -2480,7 +2484,7 @@
 <div class="manual-footer">
     <strong>Tidesy Smart Devices LLC</strong>
     Tide data: NOAA &nbsp;|&nbsp; Weather: Open-Meteo &nbsp;|&nbsp; Alerts: NWS
-    <br>Firmware 3.2.0 &nbsp;|&nbsp; Published October 17, 2026
+    <br>Firmware 3.2.0 &nbsp;|&nbsp; Published November 21, 2026
 </div>
 
 </div><!-- /.container -->
