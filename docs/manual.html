@@ -10,7 +10,7 @@
 
 <!-- ========== NAV BAR ========== -->
 <nav class="nav-bar">
-    <div class="nav-brand">Tidesy Manual <span class="version-pill" style="display:inline-block;padding:3px 10px;margin-left:10px;background:#1f6feb;color:#fff;border-radius:11px;font-size:11px;font-weight:600;letter-spacing:0.3px;vertical-align:middle;">v3.2.0 &middot; November 21, 2026</span></div>
+    <div class="nav-brand">Tidesy Manual <span class="version-pill" style="display:inline-block;padding:3px 10px;margin-left:10px;background:#1f6feb;color:#fff;border-radius:11px;font-size:11px;font-weight:600;letter-spacing:0.3px;vertical-align:middle;">v3.2.0 &middot; December 6, 2026</span></div>
     <button class="nav-hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu">&#9776;</button>
     <div class="nav-menu">
         <a href="#quick-setup">Quick Setup</a>
@@ -221,6 +221,10 @@
         <tr>
             <td>Setup page won't load</td>
             <td>Be patient &mdash; your phone runs through WiFi handshake tasks when connecting to a new network for the first time. Wait up to 30 seconds. If it still doesn&rsquo;t load, try navigating directly to <code>192.168.4.1</code> in your browser.</td>
+        </tr>
+        <tr>
+            <td>Android: Chrome opens &ldquo;App info&rdquo; instead of the setup page</td>
+            <td>Chrome needs the <strong>Nearby devices</strong> permission: on the App info page tap <strong>Permissions</strong> &rarr; <strong>Nearby devices</strong> &rarr; <strong>Allow</strong>, then open <code>http://192.168.4.1</code> again. Or use Samsung Internet, Firefox or a laptop. <a href="#sec-android-nearby">Details</a>.</td>
         </tr>
         <tr>
             <td>WiFi verification fails</td>
@@ -627,6 +631,19 @@
         <li><strong>Password:</strong> <code>tide1234</code></li>
         <li><strong>Setup URL:</strong> <code>http://192.168.4.1</code></li>
     </ul>
+    <div class="note-box" id="sec-android-nearby">
+        <strong>Android phones using Chrome:</strong> newer versions of Chrome need a phone permission called
+        <strong>Nearby devices</strong> before they will open a local address like <code>192.168.4.1</code>.
+        If Chrome asks to &ldquo;connect to a nearby device&rdquo; and then takes you to its <em>App info</em>
+        page in your phone&rsquo;s settings, it has not switched the permission on for you. To finish:
+        <ol>
+            <li>On Chrome&rsquo;s App info page, tap <strong>Permissions</strong>.</li>
+            <li>Tap <strong>Nearby devices</strong> and choose <strong>Allow</strong>.</li>
+            <li>Go back to Chrome and type <code>http://192.168.4.1</code> again, still connected to <code>TidesySetup</code>.</li>
+        </ol>
+        If the permission isn&rsquo;t there, or the page still won&rsquo;t open, use a different browser:
+        Samsung Internet (on a Samsung phone) or Firefox don&rsquo;t need this permission. A laptop works too.
+    </div>
 
     <h3>WiFi Configuration (Setup Hotspot)</h3>
     <p>Tidesy supports <strong>2.4 GHz WiFi only</strong>. 5 GHz networks are not supported. Most routers broadcast both bands; make sure you select the 2.4 GHz network.</p>
@@ -2031,6 +2048,10 @@
             <td>Turn off WiFi on your phone, wait a few seconds, and turn it back on. If it still doesn&rsquo;t appear, unplug Tidesy, wait 15 seconds, and plug it back in. Make sure your phone/computer is searching for 2.4 GHz networks, not filtering to 5 GHz only.</td>
         </tr>
         <tr>
+            <td>Setup page at 192.168.4.1 won&rsquo;t open on an Android phone (Chrome sends you to &ldquo;App info&rdquo;)</td>
+            <td>Newer Chrome on Android needs the phone&rsquo;s <strong>Nearby devices</strong> permission to open a local address. On Chrome&rsquo;s App info page tap <strong>Permissions</strong>, then <strong>Nearby devices</strong>, and choose <strong>Allow</strong>. Go back to Chrome and open <code>http://192.168.4.1</code> again while still on <code>TidesySetup</code>. If that doesn&rsquo;t work, use Samsung Internet or Firefox, which don&rsquo;t need the permission, or a laptop. See <a href="#sec-android-nearby">section 4</a>.</td>
+        </tr>
+        <tr>
             <td>Can&rsquo;t connect to home WiFi</td>
             <td>Verify the network is 2.4 GHz. Double-check the password &mdash; tap the eye icon on the
                 setup page to see what you typed. Ensure the device is within WiFi range. The device
@@ -2484,7 +2505,7 @@
 <div class="manual-footer">
     <strong>Tidesy Smart Devices LLC</strong>
     Tide data: NOAA &nbsp;|&nbsp; Weather: Open-Meteo &nbsp;|&nbsp; Alerts: NWS
-    <br>Firmware 3.2.0 &nbsp;|&nbsp; Published November 21, 2026
+    <br>Firmware 3.2.0 &nbsp;|&nbsp; Published December 6, 2026
 </div>
 
 </div><!-- /.container -->
