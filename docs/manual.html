@@ -10,7 +10,7 @@
 
 <!-- ========== NAV BAR ========== -->
 <nav class="nav-bar">
-    <div class="nav-brand">Tidesy Manual <span class="version-pill" style="display:inline-block;padding:3px 10px;margin-left:10px;background:#1f6feb;color:#fff;border-radius:11px;font-size:11px;font-weight:600;letter-spacing:0.3px;vertical-align:middle;">v3.2.0 &middot; December 6, 2026</span></div>
+    <div class="nav-brand">Tidesy Manual <span class="version-pill" style="display:inline-block;padding:3px 10px;margin-left:10px;background:#1f6feb;color:#fff;border-radius:11px;font-size:11px;font-weight:600;letter-spacing:0.3px;vertical-align:middle;">v3.2.0 &middot; December 28, 2026</span></div>
     <button class="nav-hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu">&#9776;</button>
     <div class="nav-menu">
         <a href="#quick-setup">Quick Setup</a>
@@ -221,6 +221,10 @@
         <tr>
             <td>Setup page won't load</td>
             <td>Be patient &mdash; your phone runs through WiFi handshake tasks when connecting to a new network for the first time. Wait up to 30 seconds. If it still doesn&rsquo;t load, try navigating directly to <code>192.168.4.1</code> in your browser.</td>
+        </tr>
+        <tr>
+            <td>Google search results or a login page of another website appear instead of the setup page</td>
+            <td>The address was searched for instead of opened, usually because it was typed into the Google app (colorful G icon). Open a web browser instead &mdash; Internet on a Samsung phone, Chrome on other Android phones, Safari on an iPhone &mdash; and type <code>http://192.168.4.1</code> in the address bar. Don&rsquo;t sign in or register on the websites Google lists. <a href="#sec-google-app">How to tell them apart</a>.</td>
         </tr>
         <tr>
             <td>Android: Chrome opens &ldquo;App info&rdquo; instead of the setup page</td>
@@ -631,6 +635,29 @@
         <li><strong>Password:</strong> <code>tide1234</code></li>
         <li><strong>Setup URL:</strong> <code>http://192.168.4.1</code></li>
     </ul>
+    <div class="note-box" id="sec-google-app">
+        <strong>Did you get Google search results, or a website that asks you to log in or register?</strong>
+        Then the address was searched for instead of opened. Close that page. Those websites have nothing to do
+        with Tidesy, and Tidesy&rsquo;s setup page never asks you to register.
+        <p>This usually happens in the <strong>Google app</strong>. It looks a lot like a web browser, but the two do different jobs:</p>
+        <ul>
+            <li><strong>The Google app searches.</strong> Its icon is a colorful letter <strong>G</strong>. The Google search bar on many Android home screens opens it too. Whatever you type, it looks for websites <em>about</em> it.</li>
+            <li><strong>A web browser opens an address.</strong> It has an address bar, usually at the top or bottom of the screen, that shows which website you are on. Type an address there and it goes straight to that page.</li>
+        </ul>
+        <p>Look for one of these browsers on your phone:</p>
+        <ul>
+            <li><strong>Samsung phone:</strong> <em>Internet</em> (purple icon with a white planet)</li>
+            <li><strong>Other Android phones:</strong> <em>Chrome</em> (red, yellow and green circle with a blue center)</li>
+            <li><strong>iPhone:</strong> <em>Safari</em> (blue compass)</li>
+        </ul>
+        <p>Then open the setup page:</p>
+        <ol>
+            <li>Turn off mobile data for now, and check that your phone is still connected to <code>TidesySetup</code>. A &ldquo;no internet&rdquo; message is normal; stay connected.</li>
+            <li>Open the browser and tap its address bar. Delete what is there.</li>
+            <li>Type <code>http://192.168.4.1</code> with all the dots and no spaces, and tap Go.</li>
+        </ol>
+        Turn mobile data back on when setup is done.
+    </div>
     <div class="note-box" id="sec-android-nearby">
         <strong>Android phones using Chrome:</strong> newer versions of Chrome need a phone permission called
         <strong>Nearby devices</strong> before they will open a local address like <code>192.168.4.1</code>.
@@ -2048,6 +2075,10 @@
             <td>Turn off WiFi on your phone, wait a few seconds, and turn it back on. If it still doesn&rsquo;t appear, unplug Tidesy, wait 15 seconds, and plug it back in. Make sure your phone/computer is searching for 2.4 GHz networks, not filtering to 5 GHz only.</td>
         </tr>
         <tr>
+            <td>Google search results or a login page of another website appear instead of the setup page</td>
+            <td>The Google app (colorful G icon) looks like a web browser, but it searches for the address instead of opening it. Turn off mobile data, stay connected to <code>TidesySetup</code>, and type <code>http://192.168.4.1</code> in the address bar of a web browser such as Samsung Internet, Chrome or Safari. Don&rsquo;t sign in or register on the websites Google lists. See <a href="#sec-google-app">section 4</a>.</td>
+        </tr>
+        <tr>
             <td>Setup page at 192.168.4.1 won&rsquo;t open on an Android phone (Chrome sends you to &ldquo;App info&rdquo;)</td>
             <td>Newer Chrome on Android needs the phone&rsquo;s <strong>Nearby devices</strong> permission to open a local address. On Chrome&rsquo;s App info page tap <strong>Permissions</strong>, then <strong>Nearby devices</strong>, and choose <strong>Allow</strong>. Go back to Chrome and open <code>http://192.168.4.1</code> again while still on <code>TidesySetup</code>. If that doesn&rsquo;t work, use Samsung Internet or Firefox, which don&rsquo;t need the permission, or a laptop. See <a href="#sec-android-nearby">section 4</a>.</td>
         </tr>
@@ -2505,7 +2536,7 @@
 <div class="manual-footer">
     <strong>Tidesy Smart Devices LLC</strong>
     Tide data: NOAA &nbsp;|&nbsp; Weather: Open-Meteo &nbsp;|&nbsp; Alerts: NWS
-    <br>Firmware 3.2.0 &nbsp;|&nbsp; Published December 6, 2026
+    <br>Firmware 3.2.0 &nbsp;|&nbsp; Published December 28, 2026
 </div>
 
 </div><!-- /.container -->
