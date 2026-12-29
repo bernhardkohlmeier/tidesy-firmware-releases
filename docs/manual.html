@@ -10,7 +10,7 @@
 
 <!-- ========== NAV BAR ========== -->
 <nav class="nav-bar">
-    <div class="nav-brand">Tidesy Manual <span class="version-pill" style="display:inline-block;padding:3px 10px;margin-left:10px;background:#1f6feb;color:#fff;border-radius:11px;font-size:11px;font-weight:600;letter-spacing:0.3px;vertical-align:middle;">v3.2.0 &middot; December 28, 2026</span></div>
+    <div class="nav-brand">Tidesy Manual <span class="version-pill" style="display:inline-block;padding:3px 10px;margin-left:10px;background:#1f6feb;color:#fff;border-radius:11px;font-size:11px;font-weight:600;letter-spacing:0.3px;vertical-align:middle;">v3.2.0 &middot; December 29, 2026</span></div>
     <button class="nav-hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu">&#9776;</button>
     <div class="nav-menu">
         <a href="#quick-setup">Quick Setup</a>
@@ -216,7 +216,7 @@
         </tr>
         <tr>
             <td>Can't find TidesySetup network</td>
-            <td>Turn off WiFi on your phone, wait a few seconds, and turn it back on. If it still doesn&rsquo;t appear, unplug Tidesy, wait 15 seconds, and plug it back in. Make sure your phone/computer is on 2.4 GHz, not 5 GHz only.</td>
+            <td>Turn off WiFi on your phone, wait a few seconds, and turn it back on. If it still doesn&rsquo;t appear, unplug Tidesy, wait 15 seconds, and plug it back in. Make sure your phone/computer is on 2.4 GHz, not 5 GHz only. If no phone can see it, the charger or cable may be too weak: see <a href="#sec-flicker">Power &amp; Cable Issues</a>.</td>
         </tr>
         <tr>
             <td>Setup page won't load</td>
@@ -2072,7 +2072,7 @@
         <tr><th>Problem</th><th>Solution</th></tr>
         <tr>
             <td>Can&rsquo;t find TidesySetup hotspot</td>
-            <td>Turn off WiFi on your phone, wait a few seconds, and turn it back on. If it still doesn&rsquo;t appear, unplug Tidesy, wait 15 seconds, and plug it back in. Make sure your phone/computer is searching for 2.4 GHz networks, not filtering to 5 GHz only.</td>
+            <td>Turn off WiFi on your phone, wait a few seconds, and turn it back on. If it still doesn&rsquo;t appear, unplug Tidesy, wait 15 seconds, and plug it back in. Make sure your phone/computer is searching for 2.4 GHz networks, not filtering to 5 GHz only. If no phone can see it, the charger or cable may be too weak: see <a href="#sec-flicker">Power &amp; Cable Issues</a>.</td>
         </tr>
         <tr>
             <td>Google search results or a login page of another website appear instead of the setup page</td>
@@ -2139,6 +2139,25 @@
                 cable, and a power supply rated at least 5V 2A. Phone chargers and computer USB
                 ports vary a lot in how much power they will deliver.</td>
         </tr>
+        <tr id="sec-flicker">
+            <td>The screen flickers or stutters quickly, or <code>TidesySetup</code> does not appear
+                on any phone</td>
+            <td>Tidesy may not be getting enough steady power. Weak power can cause either problem, or
+                both at once.
+                <ol>
+                    <li>Unplug Tidesy.</li>
+                    <li>Use a different charger, rated at least 5V 2A (2000 mA), plugged straight into
+                        a wall outlet &mdash; not into a computer, a TV or a power strip.</li>
+                    <li>Try a different USB-C cable as well, and push the plug all the way in (see the
+                        first row of this table).</li>
+                    <li>Wait about a minute, then look for <code>TidesySetup</code> again if you have
+                        not finished setup.</li>
+                </ol>
+                If it still flickers, send a short video of the screen and a photo of the small print
+                on the charger to <a href="mailto:support@tidesy.com">support@tidesy.com</a>. A flicker
+                for up to a minute while a firmware update installs is normal: do not unplug Tidesy
+                then.</td>
+        </tr>
     </table>
 
     <h3>Display Issues</h3>
@@ -2147,6 +2166,10 @@
         <tr>
             <td>Blank screen</td>
             <td>Check that the USB-C cable is securely connected and the power source provides at least 5V 2A. Try the reset button on the back of the device.</td>
+        </tr>
+        <tr>
+            <td>Flickering or stuttering screen</td>
+            <td>Usually a weak charger or cable. See <a href="#sec-flicker">Power &amp; Cable Issues</a>.</td>
         </tr>
         <tr>
             <td>Frozen display</td>
@@ -2536,7 +2559,7 @@
 <div class="manual-footer">
     <strong>Tidesy Smart Devices LLC</strong>
     Tide data: NOAA &nbsp;|&nbsp; Weather: Open-Meteo &nbsp;|&nbsp; Alerts: NWS
-    <br>Firmware 3.2.0 &nbsp;|&nbsp; Published December 28, 2026
+    <br>Firmware 3.2.0 &nbsp;|&nbsp; Published December 29, 2026
 </div>
 
 </div><!-- /.container -->
